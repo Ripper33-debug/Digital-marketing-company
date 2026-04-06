@@ -2,6 +2,9 @@
 
 import { useState } from "react";
 
+const inputClass =
+  "mt-2 w-full rounded-lg border border-white/15 bg-navy-950/80 px-4 py-3 text-sm text-foreground placeholder:text-muted/70 outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/30";
+
 export function ContactForm() {
   const [sent, setSent] = useState(false);
 
@@ -11,7 +14,7 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="mt-10 space-y-6">
+    <form onSubmit={handleSubmit} className="mt-8 space-y-6">
       <div className="grid gap-6 sm:grid-cols-2">
         <div>
           <label htmlFor="name" className="block text-sm font-medium text-foreground">
@@ -22,7 +25,7 @@ export function ContactForm() {
             name="name"
             required
             autoComplete="name"
-            className="mt-2 w-full rounded-lg border border-white/15 bg-navy-950/80 px-4 py-3 text-sm text-foreground placeholder:text-muted/70 outline-none ring-accent/0 transition focus:border-accent focus:ring-2 focus:ring-accent/30"
+            className={inputClass}
             placeholder="Alex Morgan"
           />
         </div>
@@ -36,43 +39,60 @@ export function ContactForm() {
             type="email"
             required
             autoComplete="email"
-            className="mt-2 w-full rounded-lg border border-white/15 bg-navy-950/80 px-4 py-3 text-sm text-foreground placeholder:text-muted/70 outline-none focus:border-accent focus:ring-2 focus:ring-accent/30"
+            className={inputClass}
             placeholder="you@company.com"
           />
         </div>
       </div>
-      <div>
-        <label htmlFor="company" className="block text-sm font-medium text-foreground">
-          Company
-        </label>
-        <input
-          id="company"
-          name="company"
-          autoComplete="organization"
-          className="mt-2 w-full rounded-lg border border-white/15 bg-navy-950/80 px-4 py-3 text-sm text-foreground placeholder:text-muted/70 outline-none focus:border-accent focus:ring-2 focus:ring-accent/30"
-          placeholder="Optional"
-        />
+      <div className="grid gap-6 sm:grid-cols-2">
+        <div>
+          <label htmlFor="phone" className="block text-sm font-medium text-foreground">
+            Phone
+          </label>
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            required
+            autoComplete="tel"
+            className={inputClass}
+            placeholder="+1 (555) 000-0000"
+          />
+        </div>
+        <div>
+          <label htmlFor="company" className="block text-sm font-medium text-foreground">
+            Company name
+          </label>
+          <input
+            id="company"
+            name="company"
+            required
+            autoComplete="organization"
+            className={inputClass}
+            placeholder="Acme Inc."
+          />
+        </div>
       </div>
       <div>
-        <label htmlFor="interest" className="block text-sm font-medium text-foreground">
-          What do you need help with?
+        <label htmlFor="budget" className="block text-sm font-medium text-foreground">
+          Monthly budget
         </label>
         <select
-          id="interest"
-          name="interest"
-          className="mt-2 w-full rounded-lg border border-white/15 bg-navy-950/80 px-4 py-3 text-sm text-foreground outline-none focus:border-accent focus:ring-2 focus:ring-accent/30"
+          id="budget"
+          name="budget"
+          className={inputClass}
           defaultValue=""
           required
         >
           <option value="" disabled>
-            Select an option
+            Select a range
           </option>
-          <option value="seo">SEO &amp; organic</option>
-          <option value="paid">Paid ads (Google / Meta)</option>
-          <option value="social">Social media</option>
-          <option value="content">Content marketing</option>
-          <option value="web">Web design / dev</option>
-          <option value="full">Full-service / not sure</option>
+          <option value="under-5k">Under $5,000 / month</option>
+          <option value="5k-10k">$5,000 – $10,000 / month</option>
+          <option value="10k-25k">$10,000 – $25,000 / month</option>
+          <option value="25k-50k">$25,000 – $50,000 / month</option>
+          <option value="50k-plus">$50,000+ / month</option>
+          <option value="not-sure">Not sure yet</option>
         </select>
       </div>
       <div>
@@ -84,8 +104,8 @@ export function ContactForm() {
           name="message"
           required
           rows={5}
-          className="mt-2 w-full resize-y rounded-lg border border-white/15 bg-navy-950/80 px-4 py-3 text-sm text-foreground placeholder:text-muted/70 outline-none focus:border-accent focus:ring-2 focus:ring-accent/30"
-          placeholder="Goals, timeline, budget ballpark—whatever helps us prep."
+          className={`${inputClass} resize-y`}
+          placeholder="Goals, timeline, channels you’re considering—whatever helps us prepare for your call."
         />
       </div>
       <button
@@ -96,8 +116,8 @@ export function ContactForm() {
       </button>
       {sent && (
         <p className="text-sm text-accent-bright" role="status">
-          Thanks—this demo form doesn’t post anywhere yet. Wire it to your API,
-          Formspree, or email handler next.
+          Thanks—this demo form doesn’t post anywhere yet. Connect it to your API,
+          Formspree, or CRM to capture leads.
         </p>
       )}
     </form>
