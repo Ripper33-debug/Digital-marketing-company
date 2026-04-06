@@ -1,23 +1,33 @@
-# Digital marketing company — website
+# Digital marketing company — Next.js site
 
-Static marketing site (HTML, CSS, JS). Open `index.html` in a browser or serve the folder locally.
+Full-service agency marketing site built with **Next.js (App Router)** and **Tailwind CSS v4**: Home, Services, About, Case Studies, and Contact. Palette: dark navy with electric blue accents and orange CTAs.
 
-## Local preview
+## Develop
 
 ```bash
-cd Digital-marketing-company
-python3 -m http.server 8080
+npm install
+npm run dev
 ```
 
-Visit http://localhost:8080
+Open [http://localhost:3000](http://localhost:3000).
 
-## Push changes to GitHub
+## Production
 
 ```bash
-git status
+npm run build
+npm start
+```
+
+## Deploy
+
+Works on [Vercel](https://vercel.com) out of the box—connect the GitHub repo and deploy.
+
+## Push updates
+
+```bash
 git add .
 git commit -m "Describe your change"
 git push origin main
 ```
 
-If `main` does not exist yet, use `git push -u origin main` after the first commit.
+The contact form is a UI demo: connect `components/contact-form.tsx` to your API, Formspree, or email provider.
