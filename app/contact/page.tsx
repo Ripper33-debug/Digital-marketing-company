@@ -4,80 +4,87 @@ import { ContactForm } from "@/components/contact-form";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Lumen Digital—SEO, paid media, social, content, and web. Book a strategy call or send a message.",
+    "Contact Liftoff Digital—tell us about your business and goals. We’ll reach out within one business day.",
 };
 
 const agency = {
-  name: "Lumen Digital",
-  addressLines: ["1200 Market Street", "Suite 400", "San Francisco, CA 94103"],
-  email: "hello@lumendigital.example",
-  phone: "+1 (415) 555-0142",
+  name: "Liftoff Digital",
+  cityState: "Your City, State",
+  email: "hello@liftoffdigital.com",
+  phoneDisplay: "(555) 000-0000",
+  phoneHref: "tel:+15550000000",
 };
 
 export default function ContactPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-      <p className="text-sm font-semibold uppercase tracking-widest text-accent">
-        Contact
-      </p>
-      <h1 className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">
-        Let’s grow your brand
+      <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
+        Let&apos;s Talk Growth.
       </h1>
       <p className="mt-4 max-w-2xl text-lg text-muted">
-        Share a few details and we’ll follow up within one business day. Prefer to
-        talk? Call or email us directly using the information below.
+        Tell us about your business and goals — we&apos;ll put together a custom
+        strategy and reach out within 1 business day.
       </p>
 
       <div className="mt-14 grid gap-12 lg:grid-cols-2 lg:gap-16 lg:items-start">
         <aside className="rounded-2xl border border-white/10 bg-surface/50 p-8">
           <h2 className="text-lg font-semibold">{agency.name}</h2>
-          <address className="mt-6 not-italic text-sm text-muted leading-relaxed">
-            {agency.addressLines.map((line) => (
-              <span key={line} className="block">
-                {line}
+          <ul className="mt-8 space-y-6 text-sm">
+            <li>
+              <span className="text-muted" aria-hidden>
+                📧{" "}
               </span>
-            ))}
-          </address>
-          <dl className="mt-8 space-y-5 text-sm">
-            <div>
-              <dt className="text-muted">Email</dt>
-              <dd className="mt-1">
-                <a
-                  href={`mailto:${agency.email}`}
-                  className="font-medium text-accent-bright hover:underline"
-                >
-                  {agency.email}
-                </a>
-              </dd>
-            </div>
-            <div>
-              <dt className="text-muted">Phone</dt>
-              <dd className="mt-1">
-                <a
-                  href="tel:+14155550142"
-                  className="font-medium text-accent-bright hover:underline"
-                >
-                  {agency.phone}
-                </a>
-              </dd>
-            </div>
-            <div>
-              <dt className="text-muted">Hours</dt>
-              <dd className="mt-1 text-foreground/90">
-                Monday–Friday, 9am–6pm PT
-              </dd>
-            </div>
-          </dl>
+              <a
+                href={`mailto:${agency.email}`}
+                className="font-medium text-accent-bright hover:underline"
+              >
+                {agency.email}
+              </a>
+            </li>
+            <li>
+              <span className="text-muted" aria-hidden>
+                📞{" "}
+              </span>
+              <a
+                href={agency.phoneHref}
+                className="font-medium text-accent-bright hover:underline"
+              >
+                {agency.phoneDisplay}
+              </a>
+            </li>
+            <li className="text-muted">
+              <span aria-hidden>📍 </span>
+              <span className="text-foreground/90">{agency.cityState}</span>
+            </li>
+          </ul>
         </aside>
 
         <div className="rounded-2xl border border-white/10 bg-surface/60 p-6 sm:p-8">
-          <h2 className="text-lg font-semibold">Request a strategy call</h2>
+          <h2 className="text-lg font-semibold">Send a message</h2>
           <p className="mt-2 text-sm text-muted">
-            Lead capture form—connect the submit handler to your stack when ready.
+            Connect this form to your CRM or automation when you&apos;re ready.
           </p>
           <ContactForm />
         </div>
       </div>
+
+      <section
+        id="calendar"
+        className="mt-16 rounded-2xl border border-white/10 bg-navy-900/50 p-8 text-center sm:p-10"
+      >
+        <h2 className="text-xl font-bold">Prefer to talk now?</h2>
+        <p className="mx-auto mt-3 max-w-lg text-muted">
+          Book a time directly on our calendar — no back and forth.
+        </p>
+        <a
+          href="https://calendly.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-6 inline-flex text-sm font-semibold text-accent-bright hover:underline"
+        >
+          Schedule a Call →
+        </a>
+      </section>
     </div>
   );
 }

@@ -16,11 +16,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Lumen Digital | Full-Service Marketing Agency",
-    template: "%s | Lumen Digital",
+    default: "Liftoff Digital | Full-Service Digital Marketing Agency",
+    template: "%s | Liftoff Digital",
   },
   description:
-    "SEO, paid media, social, content, and web design—strategy and execution that move revenue, not vanity metrics.",
+    "SEO, paid ads, social media, content, email, and web design—helping businesses of all sizes dominate online.",
 };
 
 export default function RootLayout({

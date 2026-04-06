@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Case Studies",
   description:
-    "Selected wins across SEO, paid media, social, content, and web—real metrics, anonymised where needed.",
+    "Selected results from Liftoff Digital across SEO, paid media, social, content, and web.",
 };
 
 const cases = [

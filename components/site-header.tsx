@@ -30,7 +30,7 @@ export function SiteHeader() {
           href="/"
           className="text-lg font-bold tracking-tight text-foreground"
         >
-          Lumen<span className="text-accent">Digital</span>
+          Liftoff<span className="text-accent"> Digital</span>
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Main">
@@ -51,7 +51,7 @@ export function SiteHeader() {
             href="/contact"
             className="rounded-lg bg-accent-orange px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-accent-orange/25 transition hover:bg-accent-orange-hover"
           >
-            Free strategy call
+            Get a Free Strategy Call
           </Link>
         </nav>
 
@@ -100,7 +100,7 @@ export function SiteHeader() {
             className="mt-2 rounded-lg bg-accent-orange px-4 py-3 text-center text-sm font-semibold text-white hover:bg-accent-orange-hover"
             onClick={() => setOpen(false)}
           >
-            Free strategy call
+            Get a Free Strategy Call
           </Link>
         </nav>
       </div>

@@ -14,11 +14,11 @@ export function SiteFooter() {
         <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
           <div className="max-w-sm">
             <p className="text-lg font-bold tracking-tight">
-              Lumen<span className="text-accent">Digital</span>
+              Liftoff<span className="text-accent"> Digital</span>
             </p>
             <p className="mt-2 text-sm text-muted">
-              Full-service growth: SEO, paid media, social, content, and web—built
-              for teams who want impact they can measure.
+              Full-service digital marketing—SEO, paid ads, social, content, email,
+              and web—so you can focus on running your business.
             </p>
           </div>
           <div>
@@ -40,7 +40,7 @@ export function SiteFooter() {
           </div>
         </div>
         <p className="mt-10 border-t border-white/10 pt-8 text-center text-xs text-muted sm:text-left">
-          © {new Date().getFullYear()} Lumen Digital. All rights reserved.
+          © 2026 Liftoff Digital. All rights reserved.
         </p>
       </div>
     </footer>

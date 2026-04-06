@@ -4,105 +4,125 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "SEO, paid advertising, social media, content marketing, and web design—strategy, creative, and performance in one team.",
+    "SEO, PPC, social, content, email, and web design—full-service digital marketing from Liftoff Digital.",
 };
 
 const services = [
   {
     id: "seo",
-    title: "SEO",
-    description:
-      "Earn visibility that lasts—technical excellence, intent-led content, and authority building that compound in organic search.",
-    deliverables: [
-      "Technical audits, Core Web Vitals, and crawl budget optimisation",
-      "Keyword strategy, information architecture, and on-page optimisation",
-      "Content briefs, cluster hubs, and editorial calendars tied to revenue",
-      "Digital PR, link acquisition, and ongoing performance reporting",
+    label: "SEO (Search Engine Optimization)",
+    heading: "Get Found on Google. Stay There.",
+    body:
+      "Stop losing customers to competitors who outrank you. Our SEO strategies are built for long-term, sustainable growth — not quick fixes that disappear with the next algorithm update.",
+    included: [
+      "Technical SEO audit & on-page optimization",
+      "Keyword research & competitive analysis",
+      "Link building & authority development",
+      "Local SEO & Google Business Profile optimization",
+      "Monthly reporting & rank tracking",
     ],
+    cta: "Start Ranking Higher →",
   },
   {
     id: "paid-advertising",
-    title: "Paid advertising",
-    description:
-      "Google and Meta campaigns structured around CAC, MER, and pipeline—not vanity clicks. Creative testing and scaling built in.",
-    deliverables: [
-      "Search, Shopping, Performance Max, and YouTube funnel mapping",
-      "Meta prospecting, retargeting, and creative iteration loops",
-      "Audience segmentation, bidding strategy, and budget governance",
-      "Unified reporting with clear targets and experiment backlogs",
+    label: "Paid Advertising (PPC)",
+    heading: "Ads That Actually Pay Off.",
+    body:
+      "Every dollar of your ad budget matters. We create and manage high-performance campaigns on Google, Meta, and beyond — engineered to deliver real ROI, not just clicks.",
+    included: [
+      "Google Search, Display & Shopping campaigns",
+      "Meta (Facebook & Instagram) ad campaigns",
+      "Audience research & targeting strategy",
+      "A/B testing & creative optimization",
+      "Full performance reporting & budget management",
     ],
+    cta: "Launch Your Campaign →",
   },
   {
     id: "social-media",
-    title: "Social media management",
-    description:
-      "Channels that sound like you and convert—editorial planning, community, and creative formats built for each platform.",
-    deliverables: [
-      "Channel strategy and monthly content calendars",
-      "Short-form video, static, and carousel creative production",
-      "Community management, moderation guidelines, and escalation paths",
-      "Influencer and UGC coordination when it fits your growth plan",
+    label: "Social Media Management",
+    heading: "Build a Brand People Follow.",
+    body:
+      "Your audience is on social media every day. We make sure they see you — and that what they see makes them want to work with you.",
+    included: [
+      "Custom content creation (graphics, captions, reels)",
+      "Platform management (Instagram, Facebook, LinkedIn, TikTok, X)",
+      "Community management & engagement",
+      "Influencer outreach & partnerships",
+      "Monthly analytics & growth reporting",
     ],
+    cta: "Grow Your Audience →",
   },
   {
     id: "content-marketing",
-    title: "Content marketing",
-    description:
-      "Messaging and assets that feed SEO, sales, and retention—one narrative across email, web, and outbound.",
-    deliverables: [
-      "Brand and product messaging frameworks",
-      "Pillar pages, guides, and lifecycle email programs",
-      "Sales-enablement: one-pagers, decks, and case study formats",
-      "Editorial QA, governance, and distribution playbooks",
+    label: "Content Marketing",
+    heading: "Content That Converts.",
+    body:
+      "Great content builds trust, drives traffic, and turns browsers into buyers. We create strategic content that works hard for your business long after it's published.",
+    included: [
+      "Blog writing & SEO article creation",
+      "Long-form guides & whitepapers",
+      "Video scripts & podcast outlines",
+      "Content calendars & editorial strategy",
+      "Lead magnet & landing page copy",
     ],
+    cta: "Start Creating →",
+  },
+  {
+    id: "email-marketing",
+    label: "Email Marketing",
+    heading: "Your Most Profitable Channel, Activated.",
+    body:
+      "Email marketing delivers an average return of $42 for every $1 spent. We help you tap into that potential with smart automation and campaigns your subscribers actually open.",
+    included: [
+      "Email strategy & list segmentation",
+      "Welcome sequences & drip campaigns",
+      "Promotional & newsletter campaigns",
+      "Klaviyo, Mailchimp & ActiveCampaign setup",
+      "A/B testing & performance optimization",
+    ],
+    cta: "Build Your List →",
   },
   {
     id: "web-design",
-    title: "Web design",
-    description:
-      "Fast, accessible experiences that rank and convert—from landing pages to full-site redesigns in modern stacks.",
-    deliverables: [
-      "UX mapping, wireframes, and high-fidelity UI in your brand system",
-      "Next.js builds with performance, accessibility, and SEO in mind",
-      "Landing page templates and component libraries for your team",
-      "CRO roadmaps: A/B tests, heatmaps, and structured experiments",
+    label: "Web Design",
+    heading: "A Website That Works as Hard as You Do.",
+    body:
+      "Your website is your #1 salesperson — it should be fast, beautiful, and built to convert. We design and develop sites that don't just look great, they generate leads.",
+    included: [
+      "Custom website design & development",
+      "Mobile-responsive & speed-optimized builds",
+      "Landing page design & CRO (conversion rate optimization)",
+      "Copywriting & on-brand messaging",
+      "Ongoing maintenance & support",
     ],
+    cta: "Redesign My Site →",
   },
 ];
 
 export default function ServicesPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-      <p className="text-sm font-semibold uppercase tracking-widest text-accent">
-        Services
-      </p>
-      <h1 className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">
-        Every channel, one playbook
+      <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
+        Full-Service Digital Marketing
       </h1>
-      <p className="mt-4 max-w-2xl text-lg text-muted">
-        Dive into what we deliver in each practice area. Combine services—or run
-        the full stack with a single accountable team.
+      <p className="mt-4 max-w-3xl text-lg text-muted">
+        From search to social, we&apos;ve got every channel covered — so you can focus
+        on running your business.
       </p>
 
       <div className="mt-20 space-y-24">
         {services.map((s, i) => (
-          <section
-            key={s.id}
-            id={s.id}
-            className="scroll-mt-28"
-          >
-            <div className="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between">
-              <div>
-                <span className="text-xs font-mono text-accent">0{i + 1}</span>
-                <h2 className="mt-2 text-3xl font-bold">{s.title}</h2>
-              </div>
-            </div>
-            <p className="mt-4 max-w-3xl text-lg text-muted">{s.description}</p>
+          <section key={s.id} id={s.id} className="scroll-mt-28">
+            <p className="text-xs font-mono text-accent">0{i + 1}</p>
+            <p className="mt-2 text-sm font-medium text-muted">{s.label}</p>
+            <h2 className="mt-3 text-3xl font-bold sm:text-4xl">{s.heading}</h2>
+            <p className="mt-4 max-w-3xl text-lg text-muted">{s.body}</p>
             <h3 className="mt-8 text-sm font-semibold uppercase tracking-wider text-accent-bright">
-              Deliverables
+              What&apos;s Included
             </h3>
-            <ul className="mt-4 space-y-3 max-w-3xl">
-              {s.deliverables.map((p) => (
+            <ul className="mt-4 max-w-3xl space-y-3">
+              {s.included.map((p) => (
                 <li key={p} className="flex gap-3 text-muted">
                   <span
                     className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-orange"
@@ -116,16 +136,17 @@ export default function ServicesPage() {
               href="/contact"
               className="mt-8 inline-flex rounded-lg bg-accent-orange px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-accent-orange/20 transition hover:bg-accent-orange-hover"
             >
-              Discuss {s.title}
+              {s.cta}
             </Link>
           </section>
         ))}
       </div>
 
       <div className="mt-24 rounded-xl border border-accent/40 bg-navy-900/80 p-8 text-center sm:text-left">
-        <p className="font-semibold text-foreground">Not sure where to start?</p>
-        <p className="mt-2 text-sm text-muted">
-          We’ll audit your funnel and recommend the highest-leverage work first.
+        <h2 className="text-xl font-bold text-foreground">Not Sure Where to Start?</h2>
+        <p className="mt-2 text-muted">
+          Book a free strategy call and we&apos;ll tell you exactly which services will
+          move the needle for your business.
         </p>
         <Link
           href="/contact"

@@ -58,6 +58,20 @@ function IconContent({ className }: IconProps) {
   );
 }
 
+function IconEmail({ className }: IconProps) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" aria-hidden>
+      <path
+        d="M4 6h16v12H4V6z"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinejoin="round"
+      />
+      <path d="M4 7l8 6 8-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 function IconWeb({ className }: IconProps) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="none" aria-hidden>
@@ -72,51 +86,42 @@ function IconWeb({ className }: IconProps) {
   );
 }
 
-function IconAnalytics({ className }: IconProps) {
-  return (
-    <svg className={className} viewBox="0 0 24 24" fill="none" aria-hidden>
-      <path d="M4 19h16" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-      <path d="M7 19V11M12 19V7M17 19v-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-    </svg>
-  );
-}
-
 const services = [
   {
     title: "SEO",
-    desc: "Rankings, technical health, and content that compounds.",
+    desc: "Rank higher on Google and drive consistent, long-term organic traffic to your business.",
     href: "/services#seo",
     Icon: IconSeo,
   },
   {
-    title: "Paid advertising",
-    desc: "Google & Meta structures tuned to revenue, not clicks.",
+    title: "Paid Advertising",
+    desc: "Get in front of the right customers fast with high-ROI Google and Meta ad campaigns.",
     href: "/services#paid-advertising",
     Icon: IconAds,
   },
   {
-    title: "Social media",
-    desc: "Calendars, creative, and community that feel on-brand.",
+    title: "Social Media",
+    desc: "Build a loyal audience and grow your brand presence across every major platform.",
     href: "/services#social-media",
     Icon: IconSocial,
   },
   {
-    title: "Content marketing",
-    desc: "Narratives and assets your sales team actually uses.",
+    title: "Content Marketing",
+    desc: "Attract and convert customers with compelling content that educates and sells.",
     href: "/services#content-marketing",
     Icon: IconContent,
   },
   {
-    title: "Web design",
-    desc: "Fast, conversion-led sites with SEO baked in.",
-    href: "/services#web-design",
-    Icon: IconWeb,
+    title: "Email Marketing",
+    desc: "Nurture leads and retain customers with automated, personalized email campaigns.",
+    href: "/services#email-marketing",
+    Icon: IconEmail,
   },
   {
-    title: "Analytics & CRO",
-    desc: "Clean data, tests, and dashboards leadership can read.",
-    href: "/services",
-    Icon: IconAnalytics,
+    title: "Web Design",
+    desc: "Convert more visitors with a fast, beautiful website built to generate leads.",
+    href: "/services#web-design",
+    Icon: IconWeb,
   },
 ];
 

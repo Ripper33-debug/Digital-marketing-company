@@ -5,27 +5,21 @@ import { useCallback, useEffect, useState } from "react";
 const testimonials = [
   {
     quote:
-      "Lumen took our paid search from a cost center to our top acquisition channel. Reporting is finally something our CFO trusts.",
-    name: "Jordan Ellis",
-    role: "VP Marketing, Northwind Labs",
+      "Liftoff Digital completely transformed our online presence. Our organic traffic doubled in 6 months and our cost-per-lead dropped by 40%.",
+    name: "Jessica M.",
+    role: "Founder of Bloom Home Goods",
   },
   {
     quote:
-      "Organic traffic doubled in eight months without sacrificing brand voice. Rare combo of technical SEO and great creative.",
-    name: "Priya Shah",
-    role: "Founder, Harbor & Co.",
+      "We were skeptical about paid ads, but the team at Liftoff had us profitable within the first month. Best investment we've made.",
+    name: "Marcus T.",
+    role: "CEO of TrueCore Fitness",
   },
   {
     quote:
-      "They behave like an in-house team—fast standups, honest pushes back, and shipping every week. Our MER has never been clearer.",
-    name: "Marcus Webb",
-    role: "E-commerce Director, Sterling Goods",
-  },
-  {
-    quote:
-      "New site, new tracking, new landing tests—all live in one quarter. The lift in qualified demos was immediate.",
-    name: "Elena Ruiz",
-    role: "CMO, Vertex SaaS",
+      "Their social media team is phenomenal. Our Instagram went from 800 to 22,000 followers in under a year.",
+    name: "Diana R.",
+    role: "Owner of Solis Skincare",
   },
 ];
 
@@ -50,10 +44,7 @@ export function TestimonialsCarousel() {
 
   return (
     <div className="relative rounded-2xl border border-white/10 bg-surface/60 px-6 py-10 sm:px-10">
-      <p className="text-center text-xs font-semibold uppercase tracking-widest text-accent">
-        Client stories
-      </p>
-      <blockquote className="mt-6 min-h-[140px] text-center">
+      <blockquote className="min-h-[160px] text-center">
         <p className="text-lg font-medium leading-relaxed text-foreground sm:text-xl">
           “{t.quote}”
         </p>
